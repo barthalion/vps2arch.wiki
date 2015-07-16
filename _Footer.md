@@ -1,0 +1,1 @@
+Donate with [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=2VCYN7NGBS2WA)
