@@ -7,3 +7,5 @@ VPS Provider                                   | Original Linux Distro      | St
 [Digital Ocean](https://www.digitalocean.com/) | Ubuntu 14.04 (x86, x86_64) | Partially Supported | Kernel can't be changed, use Debian 8.1 image instead
 [Digital Ocean](https://www.digitalocean.com/) | Centos 6.5 (x86, x86_64)   | Not Supported       | Kernel doesn't work for some selinux problems, use Debian 8.1 image instead
 [Digital Ocean](https://www.digitalocean.com/) | Centos 7 (x86_64)          | Not Supported       | Kernel can't be changed and it doesn't work as is, use Debian 8.1 image instead
+[OVH](http://www.ovh.com/)                     | Debian 7 (x86, x86_64)     | Supported           | OpenVZ with old kernel, systemd is downgraded and fixed to v219
+[OVH](http://www.ovh.com/)                     | Debian 8 (x86_64)          | Not Supported       | Cannot remove some directories and I can't find why, use Debian 7 image instead
