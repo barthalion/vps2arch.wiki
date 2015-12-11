@@ -9,4 +9,4 @@ VPS Provider                                   | Original Linux Distro      | St
 [Digital Ocean](https://www.digitalocean.com/) | Centos 7 (x86_64)          | Not Supported       | Kernel can't be changed and it doesn't work as is, use Debian 8.1 image instead
 [OVH VPS Classic](http://www.ovh.com/)         | Debian 7 (x86, x86_64)     | Supported           | OpenVZ VPS
 [OVH VPS Classic](http://www.ovh.com/)         | Debian 8 (x86_64)          | Not Supported       | Cannot remove some directories and I can't find why, use Debian 7 image instead
-[Vscale](http://vscale.io)                     | Debian 8                   | Supported           | Reported in [#6](../../issues/6)
+[Vscale](http://vscale.io)                     | Debian 8                   | Supported           | Reported in [#6](../issues/6)
