@@ -9,4 +9,10 @@ VPS Provider                                   | Original Linux Distro      | St
 [Digital Ocean](https://www.digitalocean.com/) | Centos 7 (x86_64)          | Not Supported       | Kernel can't be changed and it doesn't work as is, use Debian 8.1 image instead
 [OVH VPS Classic](http://www.ovh.com/)         | Debian 7 (x86, x86_64)     | Supported           | OpenVZ VPS
 [OVH VPS Classic](http://www.ovh.com/)         | Debian 8 (x86_64)          | Not Supported       | Cannot remove some directories and I can't find why, use Debian 7 image instead
+[CheapVPS](http://www.cheapvps.co.uk/)         | Ubuntu 14.04 (x86_64)      | Supported           | Reported in [#4](../issues/4)
+[Wable](https://wable.com/)                    | Debian 7                   | Supported           | Reported in [#5](../issues/5)
 [Vscale](http://vscale.io)                     | Debian 8                   | Supported           | Reported in [#6](../issues/6)
+[Afterburst](http://afterburst.com/)           | Debian 7 (x86_64)          | Supported           | Reported in [#7](../issues/7)
+[DataShack](https://www.datashack.net/)        | Ubuntu 15.10 (x86_64)      | Supported           | Reported in [#7](../issues/7)
+[HOST1PLUS](https://manage.host1plus.com/)     | ?                          | Supported           | Reported in [#8](../issues/8)
+[Axfone](https://www.axfone.eu/)               | Debian 8 (x86_64)          | Supported           | Reported via mail
