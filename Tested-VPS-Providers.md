@@ -16,3 +16,6 @@ VPS Provider                                   | Original Linux Distro      | St
 [DataShack](https://www.datashack.net/)        | Ubuntu 15.10 (x86_64)      | Supported           | Reported in [#7](../issues/7)
 [HOST1PLUS](https://manage.host1plus.com/)     | ?                          | Supported           | Reported in [#8](../issues/8)
 [Axfone](https://www.axfone.eu/)               | Debian 8 (x86_64)          | Supported           | Reported via mail
+[Azure](https://azure.microsoft.com/)          | Ubuntu 14.04               | Supported           | Reported in [#10](../issues/10)
+[LeaseWeb](https://www.leaseweb.com/)          | Ubuntu 14.04 (x86_64)      | Supported           | See comments in [#11](../issues/11)
+[Wholesale](https://www.wholesaleinternet.net/)| ?                          | Supported           | See comments in [#12](../issues/12)
