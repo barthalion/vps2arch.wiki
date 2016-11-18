@@ -4,7 +4,9 @@ Only tested on Ubuntu 16.04 image (default one)
 
 As root:
 * Launch vps2arch:  
-`wget http://git.io/vps2arch && chmod +x vps2arch && ./vps2arch`
+`wget http://git.io/vps2arch`  
+`chmod +x vps2arch`  
+`./vps2arch -b none -m http://archlinux.mirrors.ovh.net/archlinux`
 * Don't reboot now!
 * Make systemd-networkd to use DHCP:  
 `rm -f /etc/systemd/network/default.network`
