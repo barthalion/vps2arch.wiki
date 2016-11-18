@@ -13,8 +13,8 @@ As root:
 * Don't permit root login without ssh key:  
 `sed -i '/^PermitRootLogin /d' /etc/ssh/sshd_config`
 * Apply Scaleway customizations:  
-`pacman -S wget`
-`wget -qO - https://j.mp/scw-skeleton | FLAVORS=common,systemd bash -e`    
+`pacman -S wget`  
+`wget -qO - https://j.mp/scw-skeleton | FLAVORS=common,systemd bash -e`  
 `systemctl enable /etc/systemd/system/scw-*.service`  
 * Fix permissions (should be fixed by Scaleway):  
 `touch /root/.ssh/authorized_keys`  
