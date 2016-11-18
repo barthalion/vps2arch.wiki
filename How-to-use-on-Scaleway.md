@@ -6,7 +6,7 @@ As root:
 * Launch vps2arch:  
 `wget http://git.io/vps2arch && chmod +x vps2arch && ./vps2arch`
 * Don't reboot now!
-* Make systemd-networkd to Use DHCP:  
+* Make systemd-networkd to use DHCP:  
 `rm -f /etc/systemd/network/default.network`
 * Don't permit root login without ssh key:  
 `sed -i '/^PermitRootLogin /d' /etc/ssh/sshd_config`
