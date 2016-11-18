@@ -15,8 +15,9 @@ As root:
 * Apply scaleway customizations:  
 `curl -qL https://j.mp/scw-skeleton | FLAVORS=common,feature-motd,systemd DL=curl bash -e`  
 `pacman -S wget`  
-`systemctl enable --now /etc/systemd/system/scw-*.service`  
+`systemctl enable /etc/systemd/system/scw-*.service`  
 * Fix permissions:  
+`touch /root/.ssh/authorized_keys`
 `chmod 0600 /root/.ssh/authorized_keys`  
 `chmod 0750 /root`
 * Hard-Reboot:  
