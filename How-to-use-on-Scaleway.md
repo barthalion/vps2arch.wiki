@@ -17,7 +17,7 @@ As root:
 `pacman -S wget`  
 `systemctl enable /etc/systemd/system/scw-*.service`  
 * Fix permissions:  
-`touch /root/.ssh/authorized_keys`
+`touch /root/.ssh/authorized_keys`  
 `chmod 0600 /root/.ssh/authorized_keys`  
 `chmod 0750 /root`
 * Hard-Reboot:  
