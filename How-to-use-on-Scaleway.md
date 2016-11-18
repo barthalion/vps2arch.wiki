@@ -12,6 +12,7 @@ As root:
 `sed -i '/^PermitRootLogin /d' /etc/ssh/sshd_config`
 * Apply scaleway customizations:  
 `curl -qL https://j.mp/scw-skeleton | FLAVORS=common,feature-motd,systemd DL=curl bash -e`  
+`pacman -S wget`  
 `systemctl enable --now /etc/systemd/system/scw-*.service`  
 * Fix permissions:  
 `chmod 0600 /root/.ssh/authorized_keys`  
