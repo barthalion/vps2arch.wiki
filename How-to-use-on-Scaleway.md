@@ -12,13 +12,15 @@ As root:
 `rm -f /etc/systemd/network/default.network`
 * Don't permit root login without ssh key:  
 `sed -i '/^PermitRootLogin /d' /etc/ssh/sshd_config`
-* Apply scaleway customizations:  
+* Apply Scaleway customizations:  
 `curl -qL https://j.mp/scw-skeleton | FLAVORS=common,feature-motd,systemd DL=curl bash -e`  
 `pacman -S wget`  
 `systemctl enable /etc/systemd/system/scw-*.service`  
-* Fix permissions:  
+* Fix permissions (should be fixed by Scaleway):  
 `touch /root/.ssh/authorized_keys`  
 `chmod 0600 /root/.ssh/authorized_keys`  
 `chmod 0750 /root`
+* _(Optional) Cleanup useless linux package:_  
+`pacman -Rcsu linux`
 * Hard-Reboot:  
 `sync ; reboot -f`
