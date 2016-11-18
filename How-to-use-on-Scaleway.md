@@ -16,9 +16,10 @@ As root:
 `pacman -S wget`  
 `wget -qO - https://j.mp/scw-skeleton | FLAVORS=common,systemd bash -e`  
 `systemctl enable /etc/systemd/system/scw-*.service`  
-* Fix permissions (should be fixed by Scaleway):  
+* Fix permissions:  
 `touch /root/.ssh/authorized_keys`  
 `chmod 0600 /root/.ssh/authorized_keys`  
+`chmod 0755 /etc /usr /usr/local /usr/local/bin /usr/local/sbin`  
 `chmod 0750 /root`
 * _(Optional) Cleanup useless linux package:_  
 `pacman -Rcsu linux`
