@@ -22,4 +22,4 @@ VPS Provider                                   | Original Linux Distro      | St
 [LeaseWeb](https://www.leaseweb.com/)          | Ubuntu 14.04 (x86_64)      | Supported           | See comments in [#11](../issues/11)
 [Wholesale](https://www.wholesaleinternet.net/)| ?                          | Supported           | See comments in [#12](../issues/12)
 [Amazon EC2](https://aws.amazon.com/ec2/)      | Ubuntu 14.04 (ami-dc48dcb0)| Supported           | See comments in [#21](../issues/21)
-[NothHosts](northhosts.co.uk)                  | Ubuntu 16.04 (x86_64)      | Supported            | See comments in [#29](../issues/29)
+[NorthHosts](https://northhosts.co.uk)                  | Ubuntu 16.04 (x86_64)      | Supported            | See comments in [#29](../issues/29)
