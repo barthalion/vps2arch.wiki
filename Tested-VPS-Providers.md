@@ -1,6 +1,7 @@
 VPS Provider                                   | Original Linux Distro      | Status              | Note
 -----------------------------------------------|----------------------------|---------------------|------
 [Aruba Cloud](http://arubacloud.com/)          | Ubuntu 14.04               | Supported           |
+[BandwagonHost](https://bandwagonhost.com/)    | Debian 9 (x86_64)          | Supported           |
 [CloudAtCost](http://cloudatcost.com/)         | CentOS 6 (x86, x86_64)     | Supported           |
 [CloudAtCost](http://cloudatcost.com/)         | CentOS 7 (x86_64)          | Supported           |
 [CloudAtCost](http://cloudatcost.com/)         | Ubuntu 14.04               | Supported           | See comments in [#13](../issues/13)
