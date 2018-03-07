@@ -25,3 +25,4 @@ VPS Provider                                   | Original Linux Distro      | St
 [Amazon EC2](https://aws.amazon.com/ec2/)      | Ubuntu 14.04 (ami-dc48dcb0)| Supported           | See comments in [#21](../issues/21)
 [NorthHosts](https://northhosts.co.uk)                  | Ubuntu 16.04 (x86_64)      | Supported            | See comments in [#29](../issues/29)
 [Scaleway](https://www.scaleway.com) | Ubuntu 16.04 (x86_64) | Supported | [See instructions](https://github.com/drizzt/vps2arch/wiki/How-to-use-on-Scaleway)
+[Vultr](https://vultr.com) | Ubuntu 17.04 (x86_64) | Not supported | Completely breaks VPS, can't access basic Linux commands
